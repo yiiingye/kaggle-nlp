@@ -84,4 +84,4 @@ El contenido textual es esencial: los atributos numéricos solos obtienen F1 0.6
 La predicción `results/submission.csv` se obtiene reajustando el modelo congelado sobre todo el conjunto etiquetado. No se ha enviado a Kaggle y no se conoce su puntuación en el leaderboard.
 
 ## Declaración de uso de IA
-Se ha utilizado Claude (Anthropic) para revisar el proyecto, reorganizar el código para mejorar su legibilidad, corregir errores y verificar que aspectos como comparación pareada por folds, los intervalos bootstrap y el análisis de palabras funcionales sean correctos i no sufran de data leakage. Todos los resultados se han regenerado ejecutando el nbotebook.
+Se ha utilizado Claude (Anthropic) para revisar el proyecto, reorganizar el código para mejorar su legibilidad, corregir errores y verificar que aspectos como comparación pareada por folds, los intervalos bootstrap y el análisis de palabras funcionales sean correctos y no sufran de data leakage. Todos los resultados se han regenerado ejecutando el notebook.
